@@ -1,4 +1,5 @@
-./: {*/ -build/} doc{README.md PACKAGE-README.md} legal{LICENSE.txt} manifest
+./: {*/ -build/} doc{README.md PACKAGE-README.md} legal{LICENSE.txt AUTHORS.txt} \
+    manifest
 
 # Don't install tests.
 #

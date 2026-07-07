@@ -18,14 +18,9 @@ lib{minhook}: {h c}{**} $impl_libs $intf_libs
 
 # On Windows, export the public MH_* symbols via the upstream module-definition
 # file (matching upstream's MinHook.dll ABI). This only applies to the shared
-# library member; the static library needs no exports. The .def is not a
-# compilation input, so it is not matched by the c{**} glob above.
+# library member. That is, the static library needs no exports.
 #
-switch $c.target.class
-{
-  case 'windows'
-    libs{minhook}: def{MinHook}
-}
+libs{minhook}: def{MinHook}: include = ($c.target.class == 'windows')
 
 # Build options.
 #
