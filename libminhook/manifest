@@ -1,6 +1,6 @@
 : 1
 name: libminhook
-version: 1.3.4
+version: 1.3.4+1
 language: c
 project: minhook
 summary: Minimalistic x86/x64 API hooking library for Windows
@@ -8,7 +8,7 @@ license: BSD-2-Clause
 description-file: README.md
 package-description-file: PACKAGE-README.md
 url: https://github.com/tsudakageyu/minhook
-email: willhatemail@gmail.com
+email: wroy@proton.me
 package-url: https://github.com/build2-packaging/minhook
 package-email: packaging@build2.org ; Mailing list.
 topics: API hooking, function hooking, detours, x86, x64
