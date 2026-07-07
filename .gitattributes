@@ -17,3 +17,8 @@
 # Use `binary` to make sure certain files are never auto-detected as text.
 #
 #*.png binary
+
+# Whole-directory symlinks into the upstream submodule (so the package is
+# usable directly from the git repository on Windows).
+#
+libminhook/src/hde symlink=dir
