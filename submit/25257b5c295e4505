@@ -1,0 +1,7 @@
+: 1
+name: libminhook
+version: 1.3.4+1
+language: c
+project: minhook
+summary: Minimalistic x86/x64 API hooking library for Windows
+license: BSD-2-Clause
